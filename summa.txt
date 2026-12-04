@@ -1,4 +1,4 @@
-summa: 1470
-toetajaid: 31
+summa: 2015
+toetajaid: 42
 link: https://hooandja.ee/campaigns/volukeeled-lendavad-15-000-km-kaugusele-eesti-paevadele-sydneysse/view/general
-uuendatud: 03.12.2026
+uuendatud: 04.12.2026
